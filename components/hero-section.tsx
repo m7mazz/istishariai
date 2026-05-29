@@ -59,20 +59,7 @@ export function HeroSection({ isRTL }: HeroSectionProps) {
         </p>
 
         {/* CTA Button */}
-        <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-          <div className="flex flex-col items-center gap-2">
-            <Button
-              size="lg"
-              className="min-w-[200px] text-lg font-semibold focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-            >
-              {isRTL ? "جرّب العرض التوضيحي" : "Try the AI Demo"}
-            </Button>
-            <span className="text-xs text-muted-foreground">
-              {isRTL
-                ? "(عرض توضيحي - قريباً ضمن مرحلة منحة الابتكار من مدى)"
-                : "(Concept Demo - Coming Soon under Mada Innovation Grant Phase)"}
-            </span>
-          </div>
+        <div className="flex justify-center">
           <Button
             variant="outline"
             size="lg"
